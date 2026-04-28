@@ -1,0 +1,3 @@
+Name: DOCKER_USERNAME
+Value: your dockerhub usernameName: DOCKER_PASSWORD
+Value: your dockerhub password
